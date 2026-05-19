@@ -1,6 +1,6 @@
 # Asteroids Game
 
-🎮 Live Demo: https://your-game.vercel.app
+🎮 Live Demo: https://asteroids-game-delta.vercel.app
 
 A two-level space shooter built with HTML, JavaScript, and PixiJS as a frontend hiring test assignment.
 
